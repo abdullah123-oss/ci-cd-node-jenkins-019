@@ -1,0 +1,13 @@
+{
+    "name": "ci-cd-node-jenkins-yourrollno",
+    "version": "1.0.0",
+    "main": "src/server.js",
+    "scripts": {
+      "start": "node src/server.js",
+      "test": "node tests/app.test.js"
+    },
+    "dependencies": {
+      "express": "^4.21.0"
+    }
+  }
+  
