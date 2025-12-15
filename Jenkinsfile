@@ -1,9 +1,9 @@
 pipeline {
     agent any
     stages {
-        stage('Init') {
+        stage('Placeholder') {
             steps {
-                echo 'Initial Jenkinsfile – will be extended later.'
+                echo 'Pipeline placeholder – will be updated.'
             }
         }
     }
